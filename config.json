@@ -1,1 +1,1 @@
-{ "auth": true, "dashboard": false, "security": "safe" }
+{ "auth": true, "dashboard": true, "security": "safe" }
