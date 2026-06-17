@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "node tests/app.test.js"
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3"
+  }
+}

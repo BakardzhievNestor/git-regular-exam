@@ -1,1 +1,3 @@
-function renderDashboard() { return 'Dashboard'; }
+function renderDashboard() {
+  return "Dashboard";
+}

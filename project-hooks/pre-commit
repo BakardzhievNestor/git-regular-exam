@@ -1,0 +1,15 @@
+#!/bin/sh
+
+commit_msg_file=".git/COMMIT_EDITMSG"
+
+if [ -f "$commit_msg_file" ]; then
+  commit_msg=$(cat "$commit_msg_file")
+
+  if ! echo "$commit_msg" | grep -Eq '^TASK-[0-9]+: .+'; then
+    echo "Invalid commit message format."
+    echo "Expected format: TASK-123: Fix issue"
+    exit 1
+  fi
+fi
+
+npm run format:check

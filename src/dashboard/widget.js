@@ -1,1 +1,3 @@
-function renderWidget() { return 'Widget'; }
+function renderWidget() {
+  return "Widget";
+}

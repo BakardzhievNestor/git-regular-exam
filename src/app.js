@@ -1,1 +1,1 @@
-console.log('Initial project');
+console.log("Initial project");
